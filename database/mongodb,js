@@ -1,0 +1,14 @@
+const mongoose = require('mongoose')
+
+
+async function connectDB(){
+    try {
+        mongoose.connect('mongodb+srv://TodoApp:BHJOpNlP9pBExpSG@todoappdatabase.aikera6.mongodb.net/')
+        console.log('database connected successfully....')
+    } catch (error) { 
+        console.log('failed to connect to database',error)
+        process.exit(1)
+    }  
+} 
+  
+module.exports = connectDB 
